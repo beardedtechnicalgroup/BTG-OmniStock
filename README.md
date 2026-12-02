@@ -1,114 +1,157 @@
-<img src="assets/icon.png" alt="BTG OmniStock Logo" width="88" align="left" style="margin-right: 18px; border-radius: 16px;" />
-
 # BTG OmniStock
 
-**Universal, Zero-Subscription Inventory Management for Windows PC & Android with Multi-Location Stock, Offline Wi-Fi Sync & Printable QR Labels.**
+<p align="center">
+  <strong>Universal Offline-First Business Inventory Manager for Windows PC &amp; Android</strong>
+</p>
 
-[![Platform](https://img.shields.io/badge/Platform-v1.0.2%20%E2%80%A2%20Windows%2010/11%20%2B%20Android-0ea5e9?style=for-the-badge)](#system-requirements)
-[![License Model](https://img.shields.io/badge/License-Perpetual%20%28Zero%20Subscription%29-10b981?style=for-the-badge)](https://beardedtechnicalgroup.ca/apps/btg-omnistock.html)
-[![Price](https://img.shields.io/badge/Price-%2449.99%20one-time-6366f1?style=for-the-badge)](https://buy.stripe.com/14A3cw9WJ7OAeYhcCj5EY07)
-[![Official Site](https://img.shields.io/badge/Website-beardedtechnicalgroup.ca-0284c7?style=for-the-badge)](https://beardedtechnicalgroup.ca/apps/btg-omnistock.html)
-
-<br clear="left"/>
-
----
-
-## Quick Links
-
-- **Official Product Page & Technical Specs:** [https://beardedtechnicalgroup.ca/apps/btg-omnistock.html](https://beardedtechnicalgroup.ca/apps/btg-omnistock.html)
-- **Instant License Purchase (1 Seat Included):** [Buy BTG OmniStock License ($49.99 one-time)](https://buy.stripe.com/14A3cw9WJ7OAeYhcCj5EY07)
-- **Browse Full BTG Software Catalog & Customer Reviews:** [https://beardedtechnicalgroup.ca/apps.html](https://beardedtechnicalgroup.ca/apps.html)
+<p align="center">
+  <img src="https://img.shields.io/badge/version-1.0.2-2f8262?style=for-the-badge" alt="Version 1.0.2" />
+  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20%2B%20Android-0f172a?style=for-the-badge&logo=windows" alt="Platform Windows + Android" />
+  <img src="https://img.shields.io/badge/PC-Electron%20%7C%20React%20%7C%20SQLite-2563eb?style=for-the-badge&logo=electron" alt="Electron React SQLite" />
+  <img src="https://img.shields.io/badge/Mobile-Kotlin%20%7C%20Jetpack%20Compose-7c3aed?style=for-the-badge&logo=android" alt="Kotlin Jetpack Compose" />
+  <img src="https://img.shields.io/badge/sync-Local%20Wi--Fi%20Delta%20Sync-0891b2?style=for-the-badge" alt="Local Wi-Fi Delta Sync" />
+  <img src="https://img.shields.io/badge/license-BTG%20Ed25519%20Licensed-d97706?style=for-the-badge" alt="BTG Ed25519 Licensed" />
+</p>
 
 ---
-
-![BTG OmniStock Main Interface](screenshots/screenshot-01.png)
-
 
 ## Overview
 
-Universal, zero-subscription inventory management for Windows PC and Android—built for any business from farms and workshops to retail stores, bars, auto shops, restaurants, and warehouses. Features multi-location stock per item, recommended purchase links, offline-first Android sync, QR shelf/bin labels, and a Simple Big-Button Mode.
+**BTG OmniStock** is a zero-cloud, offline-first inventory management suite pairing a **Windows Desktop application** (Electron + React + TypeScript + Tailwind CSS + embedded SQLite) with a **native Android companion app** (Kotlin + Jetpack Compose + CameraX + ML Kit Barcode/QR Scanner).
 
-Stop paying monthly per-user cloud fees just to know what parts, tools, or products you have in stock. BTG OmniStock (v1.0.2) by Bearded Technical Group runs locally on your Windows PC with an embedded SQLite database and pairs directly with the included native Android companion app over local Wi-Fi—with full offline sync for barns, yards, coolers, and fields.
-
-### ### 1. Built for Every Business Type Imaginable
-During first-run setup, choose from 8 industry-ready templates or launch the 100% Custom Business Builder:
-- • Farm & Ranch: Tools, tractor & implement parts, pumps, vehicle parts, screws/bolts/washers, metal stock & scrap, oils/fluids, and fencing supplies.
-- • Retail Store, Bar & Taproom, Auto Repair Shop, Restaurant & Kitchen, Warehouse & Logistics, Construction & Contracting, and Medical/Vet Clinic.
-- • Any Other Business: Define your own terminology, categories, nested storage locations, measurement units, and custom item fields in under 2 minutes.
-
-### ### 2. Multi-Location Stock & Dual-Mode Interface
-- • Multi-Location Stock per Item (New in v1.0.1): Track exact quantities of a single item across multiple barns, bins, shelves, or trucks (e.g., 60 bolts in Main Shop Bolt Bins + 25 in the Tractor Shed) and choose which location to adjust on PC or Android.
-- • Simple Big-Button Daily Mode: High-contrast, clutter-free home screen with 4 huge action cards (Take Out Stock, Add / Put Back Stock, Find Where Something Is, and Shopping List) built so non-tech-savvy staff or farmers can adjust stock in seconds.
-- • Full Manager & Setup Mode: Complete KPI dashboard, table & photo-grid inventory views, category breakdowns, nested storage trees, CSV/Excel import & export, audit history, and optional Employee Setup PIN protection.
-
-### ### 3. Native Android App Included (Local Wi-Fi + Offline Sync)
-- • Bundled Inside the Windows Installer: Running the single-file PC installer automatically drops a Desktop shortcut directly to the OmniStock Android APK for effortless phone setup.
-- • Instant QR Pairing: Scan the QR code on your PC screen once while on shop Wi-Fi to pair and download your entire catalog.
-- • Works 100% Offline in Barns, Coolers & Fields: Search items, scan barcodes or bin QR labels, take out/add stock by location, snap part photos with your phone camera, or create new items with zero signal. Idempotent delta sync updates your PC automatically when back on Wi-Fi without double-counting.
-
-### ### 4. Recommended Purchase Sites, Printable QR Labels & Auto-Updates
-- • Recommended Purchase Site Links (New in v1.0.1): Save a direct reorder website URL per item (Tractor Supply, NAPA, Fastenal, Amazon, etc.) and launch it in one click from the Shopping List, Inventory Table, or Android app.
-- • Printable QR Sticker Sheets: Generate and print scannable QR labels for bolt bins, tool drawers, coolers, shelves, and individual parts directly from the PC app.
-- • Smart Low-Stock Alerts & Shopping List: Automatically builds a supplier-grouped reorder list with suggested buy quantities that you can print or carry on your Android phone into town.
-- • Automatic Background Updates: Checks for new BTG OmniStock releases automatically and installs updates seamlessly.
-
----
-
-## License Entitlements
-
-- **Windows PC Program + Native Android App Included**
-- **Works Offline in Barns, Shops & Fields (Local Wi-Fi Sync)**
-- **Simple Big-Button Mode + Full Manager Mode with PIN Lock**
-- **Printable QR Bin/Shelf Labels, Part Photos & Auto-Updates**
-
-- **Instant Delivery:** Upon purchase confirmation, your installer download link and unique license key are delivered automatically via email.
-- **Offline-First Activation:** Cryptographically signed Ed25519 local lease files let you run in air-gapped venues, barns, shops, or live events without mandatory cloud check-ins.
-
----
-
-## System Requirements
-
-### ### System Requirements• PC: Windows 10 or Windows 11 (64-bit / x64), 4 GB RAM, ~250 MB free disk space• Android Companion App (Included): Android 8.0+ (Camera optional for barcode/QR scanning and part photos)• Network: Local Wi-Fi for initial pairing and syncing (zero cloud account or internet required for daily operation; internet optional for automatic software updates)
+Designed to adapt to **any business type** in under two minutes, OmniStock pairs a **Simple Big-Button Daily Mode** for non-technical shop, barn, or floor staff with a **Full Manager Mode** for setup, analytics, printable QR bin labels, CSV import/export, and multi-device LAN synchronization—all running 100% locally with **no monthly SaaS fees** and **no internet required** for daily operations.
 
 ---
 
 ## Screenshot Gallery
 
-### Screenshot 2
-![BTG OmniStock Screenshot 2](screenshots/screenshot-02.png)
+| First-Run Setup: Industry Templates | First-Run Setup: Categories, Bins & Fields |
+| :---: | :---: |
+| ![Business Setup Wizard — Industry Templates](screenshots/omnistock-01.png) | ![Business Setup Wizard — Categories & Locations](screenshots/omnistock-02.png) |
+| *Choose from 8 ready-made industry templates or build a 100% custom schema.* | *Tailor business terminology, units, categories, and nested storage trees.* |
 
-### Screenshot 3
-![BTG OmniStock Screenshot 3](screenshots/screenshot-03.png)
+| Simple Big-Button Daily Mode | Simple Mode: One-Tap Stock Checkout |
+| :---: | :---: |
+| ![Simple Big-Button Daily Mode](screenshots/omnistock-03.png) | ![Simple Mode Take Out Stock](screenshots/omnistock-04.png) |
+| *Large touch-friendly actions and low-stock alerts for everyday shop staff.* | *Category-filtered grid with instant `-1` deductions and exact bin paths.* |
 
-### Screenshot 4
-![BTG OmniStock Screenshot 4](screenshots/screenshot-04.png)
+| Full Manager Dashboard | Searchable Inventory Table & +/- Steppers |
+| :---: | :---: |
+| ![Manager Dashboard](screenshots/omnistock-05.png) | ![Inventory Table](screenshots/omnistock-06.png) |
+| *Live KPI cards, low-stock restock queue, category bars, and PC/Mobile activity.* | *Filter by category, location, or stock level with instant inline adjustments.* |
 
-### Screenshot 5
-![BTG OmniStock Screenshot 5](screenshots/screenshot-05.png)
+| Item Editor & Custom Industry Fields | Nested Storage Hierarchy (Barns & Bins) |
+| :---: | :---: |
+| ![Item Editor Modal](screenshots/omnistock-07.png) | ![Nested Storage Tree](screenshots/omnistock-08.png) |
+| *Photos, SKUs, barcodes, multi-location stock, suppliers, and custom fields.* | *Unlimited parent-child locations with scannable QR codes and item counts.* |
 
-### Screenshot 6
-![BTG OmniStock Screenshot 6](screenshots/screenshot-06.png)
-
-### Screenshot 7
-![BTG OmniStock Screenshot 7](screenshots/screenshot-07.png)
-
-### Screenshot 8
-![BTG OmniStock Screenshot 8](screenshots/screenshot-08.png)
-
-### Screenshot 9
-![BTG OmniStock Screenshot 9](screenshots/screenshot-09.png)
-
-### Screenshot 10
-![BTG OmniStock Screenshot 10](screenshots/screenshot-10.png)
-
-### Screenshot 11
-![BTG OmniStock Screenshot 11](screenshots/screenshot-11.png)
+| Printable QR Shelf & Bin Labels | Android Phone Pairing & Offline Wi-Fi Sync |
+| :---: | :---: |
+| ![Printable QR Labels](screenshots/omnistock-09.png) | ![Android Pairing Modal](screenshots/omnistock-10.png) |
+| *Batch-print scannable QR stickers for items, tool drawers, and bolt bins.* | *Scan-to-pair QR code or 6-digit LAN code for offline-first mobile sync.* |
 
 ---
 
-## Support, Feedback & Custom Engineering
+## Key Highlights
 
-Developed and supported by **Bearded Technical Group**.
-- **Website:** [https://beardedtechnicalgroup.ca](https://beardedtechnicalgroup.ca)
-- **Software Catalog & Reviews:** [https://beardedtechnicalgroup.ca/apps.html](https://beardedtechnicalgroup.ca/apps.html)
-- **Issues & Feature Requests:** Open an issue in this repository or leave a review directly on our [Apps Portal](https://beardedtechnicalgroup.ca/apps.html).
+- **Dual-Mode Interface (Simple vs. Manager):**
+  - **Simple Big-Button Mode** gives shop, barn, and floor staff oversized buttons (*Take Out Stock*, *Add / Put Back Stock*, *Find Where Something Is*, *Shopping List*) and instant barcode search.
+  - **Full Manager Mode** unlocks KPI dashboards, multi-location inventory tables, nested storage trees, printable QR labels, CSV spreadsheet import/export, activity audit logs, and business configuration—optionally protected by an **Employee Setup PIN**.
+- **8 Industry Templates + 100% Custom Builder:**
+  - Pre-configured templates for **Farm & Ranch** (with 28 realistic starter items), **Retail Store**, **Bar & Taproom**, **Auto Repair Shop**, **Restaurant & Kitchen**, **Warehouse & Logistics**, **Construction & Contracting**, and **Medical & Veterinary Clinic**—plus a custom builder for any niche.
+  - Every template customizes storage terminology (e.g., *Barns & Bins*, *Walk-Ins & Pantries*, *Zones & Bays*), item terminology, measurement units, categories, and custom item fields.
+- **Offline-First Local Wi-Fi Delta Sync:**
+  - The PC app embeds an Express + SQLite LAN Sync Server (default port `47821`) with Server-Sent Events (SSE) for real-time desktop updates.
+  - Paired Android phones keep a full local SQLite mirror and queue stock adjustments as **idempotent delta operations**—so staff can scan barcodes, deduct stock, snap part photos, and add items in barns, basements, or fields with zero signal, then sync safely back over shop Wi-Fi without overwriting edits from other devices.
+- **Printable QR Labels & Native Camera Scanning:**
+  - Generate and batch-print QR stickers for both items and storage bins directly from the PC app.
+  - Scan item barcodes or bin QR labels using the Android app's CameraX + ML Kit scanner to jump straight to stock adjustments or bin contents.
+- **Smart Reorder & Purchase Sources:**
+  - Automatic low-stock alerts, printable shopping lists with estimated order costs, one-click restock actions, and per-item **Local Store** (address, phone, account notes) and **Online Supplier** links.
+
+> For a complete breakdown of every PC and Android capability, see **[FEATURES.md](FEATURES.md)**.
+
+---
+
+## Architecture
+
+```text
+┌─────────────────────────────────────────────────────────────────────────┐
+│                     Windows PC App (Electron 33)                        │
+│  ┌──────────────────────────────┐   ┌────────────────────────────────┐  │
+│  │  React 18 + TypeScript UI    │   │  Embedded Node/Express Server  │  │
+│  │  • Simple Big-Button Mode    │◄─►│  • Port 47821 (Local LAN)      │  │
+│  │  • Full Manager Mode         │SSE│  • sql.js Embedded SQLite DB   │  │
+│  │  • QR Label Generator        │   │  • Multer Photo Storage        │  │
+│  │  • CSV Import / Export       │   │  • BTG Ed25519 License Guard   │  │
+│  └──────────────────────────────┘   └───────────────┬────────────────┘  │
+└─────────────────────────────────────────────────────┼───────────────────┘
+                                                      │ Local Wi-Fi (REST + Bearer Token)
+                                                      │ Idempotent Delta Sync + Photo Upload
+┌─────────────────────────────────────────────────────▼───────────────────┐
+│              Native Android Companion App (Kotlin / Compose)            │
+│  • Offline SQLite Mirror & Pending Delta Queue                          │
+│  • CameraX + Google ML Kit Barcode / QR Scanner                         │
+│  • Photo Capture (FileProvider) & Local/Online Supplier Actions         │
+└─────────────────────────────────────────────────────────────────────────┘
+```
+
+### Repository Layout
+
+| Path | Description |
+| :--- | :--- |
+| `pc-app/` | Electron + React + Vite + Tailwind CSS desktop app, embedded SQLite database (`sql.js`), local LAN Sync Server, CSV service, license manager, and auto-updater. |
+| `android-app/` | Native Kotlin + Jetpack Compose + Material 3 Android companion app with offline SQLite, CameraX + ML Kit scanning, and automatic background delta sync. |
+| `screenshots/` | Official UI screenshots (`omnistock-01.png` – `omnistock-10.png`). |
+
+---
+
+## BTG Licensing & Auto-Updates
+
+- **Cryptographic Ed25519 Hardware-Bound Licensing (`btg-omnistock`):**
+  - Activates online against `https://license.beardedtechnicalgroup.ca/api/activate` with hardware fingerprint (HWID) binding and verifies signed Ed25519 license payloads offline using an embedded public key.
+  - Supports offline lease continuity and clean machine deactivation/transfer directly from **Business Setup**.
+- **Seamless IIS Auto-Updates:**
+  - Powered by `electron-updater` pointed at the BTG IIS release feed (`https://beardedtechnicalgroup.ca/downloads/OmniStock/`), automatically checking for signed NSIS releases and installing updates cleanly on quit or on demand.
+
+---
+
+## Building from Source
+
+### Prerequisites
+- **Windows 10/11** with **Node.js 20+** and **npm**
+- **Android Studio** (or JDK 17 + Android SDK) to build the Android APK
+
+### 1. PC Desktop App (`pc-app/`)
+
+```powershell
+cd E:\OmniStock\pc-app
+npm install
+
+# Run in Electron desktop mode
+npm run start:electron
+
+# Run automated sync server & delta conflict tests
+npm run test:server
+
+# Build the Windows NSIS installer (outputs to pc-app/release/)
+npm run dist:win
+```
+
+### 2. Android Companion App (`android-app/`)
+
+```powershell
+cd E:\OmniStock\android-app
+.\gradlew.bat assembleDebug
+```
+
+The built APK is generated at `android-app\app\build\outputs\apk\debug\app-debug.apk` (and bundled for distribution in `pc-app\assets\OmniStock-Android.apk`).
+
+> **Windows Firewall Note:** On first launch, allow `OmniStock` on **Private networks** when Windows Defender Firewall prompts for local sync port `47821`.
+
+---
+
+<p align="center">
+  <strong>Built by Bearded Technical Group (BTG)</strong><br />
+  <a href="https://beardedtechnicalgroup.ca">beardedtechnicalgroup.ca</a>
+</p>
